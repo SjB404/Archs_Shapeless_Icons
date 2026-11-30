@@ -239,6 +239,7 @@
     <item drawable="com_thetrainline" />
     <item drawable="com_toofifi_mobile" />
     <item drawable="com_touchtype_swiftkey" />
+    <item drawable="com_tradingview_tradingviewapp" />
     <item drawable="com_transferwise_android" />
     <item drawable="com_trello" />
     <item drawable="com_twitter_android" />
@@ -267,6 +268,7 @@
     <item drawable="com_zutgames_ilovehue2" />
     <item drawable="custom_discord" />
     <item drawable="de_mash_android_calendar" />
+    <item drawable="dev_bikram_obtainx" />
     <item drawable="dev_netlob_spotistats" />
     <item drawable="droom_sleepifucan" />
     <item drawable="ee_mtakso_client" />
@@ -286,6 +288,7 @@
     <item drawable="me_pou_app" />
     <item drawable="me_pou_app3d" />
     <item drawable="me_zhanghai_android_files" />
+    <item drawable="moe_shizuku_privileged_api" />
     <item drawable="net_mm2d_android_orientationfaker" />
     <item drawable="net_mullvad_mullvadvpn" />
     <item drawable="nl_arch_deltionrooster" />

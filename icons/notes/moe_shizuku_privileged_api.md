@@ -1,0 +1,2 @@
+# Shizuku
+New 30 Nov 2026. Source: the app's monochrome launcher vector (github.com/RikkaApps/Shizuku manager/src/main/res/drawable/ic_monochrome.xml). Cat #E9EBF6 (stays white, R12), hexagon #7581C6 (its look on the indigo background), 1.18x bigger than original (Arch). Eyes #4A5BB9, oval rx1.79 ry1.57 tilted 13 and 23 degrees, measured from the launcher foreground PNG. Components from Lawnicons' appfilter.

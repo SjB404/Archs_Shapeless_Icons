@@ -324,12 +324,13 @@
  "com_google_android_calendar": {
   "label": "Calendar",
   "arch_said": [
-   "Google apps used to be clear what the difference is, then they sent to using the same colours for all of them, now it's slightly better but still not what it used to be"
+   "Google apps used to be clear what the difference is, then they sent to using the same colours for all of them, now it's slightly better but still not what it used to be",
+   "redo Calendar with the new shape and the old colors (30 Nov 2026); make the color change be halfway instead of at the top"
   ],
   "rules": [
    "R18"
   ],
-  "direction": "Google Calendar as a blue calendar page with a big white '31' (like version 4 and the older single-colour Calendar icon). Already recognisable by its own colour and shape; redrawn clean.",
+  "direction": "New 2025 Calendar shape (pinched page with a back page tab) in the old flat colours: dark blue #1967D2 top half, blue #4285F4 bottom half (split at the fold), light blue back tab, white 31 traced from the new icon.",
   "status": "redo"
  },
  "com_azizi_calorie_calculator": {
@@ -639,9 +640,12 @@
  },
  "com_jndapp_flora_material_iconpack": {
   "label": "Flora",
-  "arch_said": [],
+  "arch_said": [
+   "redo Flora from scratch (30 Nov 2026)",
+   "floras petals are slightly wonky"
+  ],
   "rules": [],
-  "direction": "Flora's multicoloured flower with the white centre, as in version 4, redrawn clean.",
+  "direction": "Redrawn from scratch: one petal shape measured from the store icon, six copies on a 6-point star, axes through the centre, one pointing straight up (overlap: purple, yellow, teal in front), flat outer and inner colours, white ring with light grey centre.",
   "status": "redo"
  },
  "family_fomo_app": {
@@ -2050,12 +2054,16 @@
  },
  "com_whatsapp": {
   "label": "WhatsApp",
-  "arch_said": [],
-  "rules": [
-   "R9",
-   "R8"
+  "arch_said": [
+   "redo WhatsApp cus its the wrong colors and i accidentally swapped the colors",
+   "whatsapp should have the white outline only, no green outline on the outline",
+   "make sure the whatsapp phone icon is accurate"
   ],
-  "direction": "WhatsApp's speech-bubble outline with the phone inside, in WhatsApp green (#25D366), as in version 4, redrawn clean.",
+  "rules": [
+   "R2",
+   "R13"
+  ],
+  "direction": "White bubble ring and white phone, green #25D366 inside the bubble only (nothing outside the white ring). Ring and phone traced from the real app icon.",
   "status": "redo"
  },
  "com_transferwise_android": {
@@ -3503,6 +3511,41 @@
    "R8"
   ],
   "direction": "The Everything Key: the light grey hexagon (#D1D2D2) with its six dashes (black #1B1D1F, top-left and bottom-right red #D71921) and the black centre dot, measured from the 512 px Play Store icon; white circle left out.",
+  "status": "done"
+ },
+ "dev_bikram_obtainx": {
+  "label": "ObtainX",
+  "arch_said": [
+   "obtainium seems to be some type of folded ribbon type design"
+  ],
+  "rules": [
+   "R30",
+   "R13"
+  ],
+  "direction": "Official ObtainX launcher drawing: folded ribbon with download arrow and gear, gradients and highlights flattened to one flat purple per ribbon face, gear flat blue.",
+  "status": "done"
+ },
+ "moe_shizuku_privileged_api": {
+  "label": "Shizuku",
+  "arch_said": [
+   "make the hexagon a bit bigger",
+   "shizuku cat has flatter eyes",
+   "shizukus eyes are still inaccurate"
+  ],
+  "rules": [
+   "R12",
+   "R9"
+  ],
+  "direction": "Official Shizuku cat (white-lavender) in front of the hexagon (light indigo, 18% bigger than the original), indigo oval eyes measured from the launcher icon.",
+  "status": "done"
+ },
+ "com_tradingview_tradingviewapp": {
+  "label": "TradingView",
+  "arch_said": [],
+  "rules": [
+   "R10"
+  ],
+  "direction": "TradingView \"TV\" mark (Simple Icons) in white; the black background is dropped.",
   "status": "done"
  }
 }

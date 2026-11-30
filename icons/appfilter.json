@@ -968,5 +968,15 @@
  ],
  "com_spandone_everythingkey": [
   "ComponentInfo{com.spandone.everythingkey/com.spandone.everythingkey.MainActivity}"
+ ],
+ "dev_bikram_obtainx": [
+  "ComponentInfo{dev.bikram.obtainx/dev.imranr.obtainium.MainActivity}"
+ ],
+ "moe_shizuku_privileged_api": [
+  "ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity}",
+  "ComponentInfo{moe.shizuku.privileged.api/af.shizuku.manager.LauncherAlias}"
+ ],
+ "com_tradingview_tradingviewapp": [
+  "ComponentInfo{com.tradingview.tradingviewapp/com.tradingview.tradingviewapp.root.view.RootActivity}"
  ]
 }

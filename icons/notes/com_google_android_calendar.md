@@ -1,2 +1,2 @@
 # Calendar
-Hand-drawn: blue (#4285F4) page, darker blue top band (#1967D2), white '31' (digits taken from the official 2020 logo, logos__google-calendar-2020.svg). Follows R18 (blue page, white 31). Differs from the app icon: flat, no gradient/folded look.
+Redone 30 Nov 2026. Shape measured from the Play Store icon (512 px, store listing of com.google.android.calendar): page with sides that pinch in at the fold, corners r=56 (fitted, 99% match), back page tab = the top half scaled to 82%. Colours from the old pack icon: #1967D2 top half, #4285F4 bottom half (Arch: colour change halfway), tab #A1C2FA. The 31 is traced from the new store icon. Gradient and purple tint of the new icon dropped (R30).

@@ -1,0 +1,2 @@
+# ObtainX
+New 30 Nov 2026. Source: the app's own launcher drawing, github.com/bikram-agarwal/ObtainX android/app/src/main/res/drawable/ic_launcher_foreground.xml (converted to SVG). Folded ribbon kept as three flat faces: #9A5ED6 left, #7447C4 right, #5C37B2 bottom; highlight overlays and gradients dropped (R30). Gear flat #3F7FC0 (middle of its purple-to-teal gradient), ring #5360B5. Package dev.bikram.obtainx, activity dev.imranr.obtainium.MainActivity (namespace kept from Obtainium).

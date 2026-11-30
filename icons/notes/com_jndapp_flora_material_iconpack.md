@@ -1,1 +1,2 @@
-Flora: six-petal flower (pink, yellow, orange, teal, blue, purple) with light centre, drawn from the exported fg layer.
+# Flora
+Redrawn from scratch 30 Nov 2026 from the Play Store icon. One petal shape (cubic lens with rounded tip, fitted to the purple petal), inner leaf the same way; six petals on a 6-point star (Arch: align to a 6 point star, not the logo), every axis through the centre, pink straight up. Front: purple, yellow, teal; back: pink, orange, blue. Colours sampled from the store icon. Centre ring #F0F4F7 r54, disc #E9E9E9.
