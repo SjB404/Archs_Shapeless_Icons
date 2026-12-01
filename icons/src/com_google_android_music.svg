@@ -1,10 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="137.6 126.6 177.8 177.8">
-<!-- Google Play Music, drawn from measurements of the app's logo layer (M17, M19; no store icon exists): the orange-red
-     play triangle with evenly rounded corners, the yellow disc (cut off by the triangle's lower edge and poking out over its
-     top edge, like in the logo), the orange centre and the white note (the Material music note shape, which the logo uses).
-     Flat colours instead of the light shading (M16); the white background is left out (R5). -->
-<path d="M160.91 127.75 L302.19 207.85 A8.9 8.9 0 0 1 302.19 223.34 L160.9 303.3 A8.9 8.9 0 0 1 147.62 295.56 L147.62 135.5 A8.9 8.9 0 0 1 160.91 127.75Z" fill="#F45028"/>
-<path d="M285.07 233.03A64.0 64.0 0 1 0 206.77 277.34Z" fill="#FFD119"/>
-<circle cx="223.5" cy="215.57" r="39.81" fill="#FF8C00"/>
-<path transform="translate(195.96 187.65) scale(2.317)" fill="#FFFFFF" d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 178 178" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.332789,0,0,0.332789,13.582569,0.000049)">
+        <path d="M0,475.22L0,59.229C0,13.727 49.285,-14.776 88.774,8.027L449.054,215.996C488.492,238.799 488.492,295.701 449.054,318.452L88.774,526.473C49.336,549.224 0,520.773 0,475.22" style="fill:rgb(244,80,40);fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(1.946561,0,0,1.946561,-78.30785,-82.110392)">
+        <path d="M74.864,50.759C78.362,49.719 82.066,49.16 85.899,49.16C104.157,49.16 119.478,61.834 123.538,78.856C124.227,81.743 124.592,84.756 124.592,87.853C124.592,90.962 124.224,93.986 123.53,96.884L74.907,124.959C58.899,120.217 47.207,105.39 47.207,87.853C47.207,70.331 58.878,55.514 74.864,50.759Z" style="fill:rgb(255,140,0);"/>
+    </g>
+    <g transform="matrix(1.176852,0,0,1.176852,-174.126305,-164.751795)">
+        <circle cx="223.5" cy="215.57" r="39.81" style="fill:rgb(255,209,25);"/>
+    </g>
+    <g transform="matrix(2.726765,0,0,2.726765,56.489519,56.084392)">
+        <path d="M12,3L12,13.55C11.41,13.21 10.73,13 10,13C7.79,13 6,14.79 6,17C6,19.21 7.79,21 10,21C12.21,21 14,19.21 14,17L14,7L18,7L18,3L12,3Z" style="fill:white;fill-rule:nonzero;"/>
+    </g>
 </svg>

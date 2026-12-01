@@ -1,9 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="77.3 0 357.4 512">
-<!-- Google Maps: the 2020 pin with the same sections (dashboard-icons google-maps), in two reds (Arch):
-     the band through the hole is dark red #C5221F, the rest Google red #EA4335; the hole stays see-through -->
-<path fill="#EA4335" stroke="#EA4335" stroke-width="1.2" stroke-linejoin="round" d="M310.1 8.5c-17-5.4-35.6-8.5-54.5-8.5C201.1 0 152 24.7 119.1 63.8l84.3 70.8z"/>
-<path fill="#EA4335" stroke="#EA4335" stroke-width="1.2" stroke-linejoin="round" d="M119.1 63.8C93.2 94.7 77.3 135 77.3 178.3c0 33.6 6.6 60.7 17.8 85.1l108.3-128.8z"/>
-<path fill="#EA4335" stroke="#EA4335" stroke-width="1.2" stroke-linejoin="round" d="M305.9 422.3c59.6-93.2 128.8-135.3 128.8-243.6 0-29.8-7.3-57.6-20.1-82.4L176.3 379c10.1 13.1 20.5 28.2 30.5 43.7 36.4 56.1 26.3 89.3 49.5 89.3s13.2-33.6 49.6-89.7"/>
-<path fill="#C5221F" d="M256 110.2c37.9 0 68.4 30.5 68.4 68.4 0 16.6-6.2 32.1-16.2 44.1 0 0 53.8-64.2 106.3-126.5-21.7-41.8-59.2-73.5-104.4-87.8L203.4 134.6c12.8-14.7 31.3-24.4 52.6-24.4"/>
-<path fill="#C5221F" d="M256 246.7c-37.9 0-68.4-30.5-68.4-68.4 0-16.6 5.8-32.1 15.9-43.7L95.1 263.3c18.6 41 49.5 74.2 81.2 115.6l131.9-156.6c-12.8 15.1-31.3 24.4-52.2 24.4"/>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 358 512" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-77.3,0)">
+        <path d="M310.1,8.5C293.1,3.1 274.5,0 255.6,0C201.1,0 152,24.7 119.1,63.8L203.4,134.6L310.1,8.5Z" style="fill:rgb(246,91,78);fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-77.3,0)">
+        <path d="M119.1,63.8C93.2,94.7 77.3,135 77.3,178.3C77.3,211.9 83.9,239 95.1,263.4L203.4,134.6L119.1,63.8Z" style="fill:rgb(234,67,53);fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-77.3,0)">
+        <path d="M305.9,422.3C365.5,329.1 434.7,287 434.7,178.7C434.7,148.9 427.4,121.1 414.6,96.3L176.3,379C186.4,392.1 196.8,407.2 206.8,422.7C243.2,478.8 233.1,512 256.3,512C279.5,512 269.5,478.4 305.9,422.3" style="fill:rgb(234,67,53);fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-77.3,0)">
+        <path d="M256,110.2C293.9,110.2 324.4,140.7 324.4,178.6C324.4,195.2 318.2,210.7 308.2,222.7C308.2,222.7 362,158.5 414.5,96.2C392.8,54.4 355.3,22.7 310.1,8.4L203.4,134.6C216.2,119.9 234.7,110.2 256,110.2" style="fill:rgb(220,38,35);fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(1,0,0,1,-77.3,0)">
+        <path d="M256,246.7C218.1,246.7 187.6,216.2 187.6,178.3C187.6,161.7 193.4,146.2 203.5,134.6L95.1,263.3C113.7,304.3 144.6,337.5 176.3,378.9L308.2,222.3C295.4,237.4 276.9,246.7 256,246.7" style="fill:rgb(204,35,32);fill-rule:nonzero;"/>
+    </g>
 </svg>

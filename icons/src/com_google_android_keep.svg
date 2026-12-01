@@ -1,1 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140"><path fill="#fbbc04" d="M50 0C22.4 0 0 22.4 0 50c0 17.6 9 33 22.7 42 3.4 2.2 5.3 5.8 5.3 9.8V108H72V101.8c0-4 1.9-7.600 5.300-9.800C91 83 100 67.600 100 50 100 22.400 77.600 0 50 0z"/><path fill="#f29900" d="M28 106H72V124c0 8-6 14-14 14H42c-8 0-14-6-14-14z"/><rect x="36" y="84" width="28" height="9" rx="4.500" fill="#fff"/></svg>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 100 140" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:affinity="https://www.affinity.studio/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(-91.432628,0,0,91.432628,92.960117,63.214285)">
+        <ellipse cx="0.47" cy="0" rx="0.53" ry="0.53" style="fill:url(#_Radial1);"/>
+    </g>
+    <g transform="matrix(0.121181,0,0,0.121181,1.527671,56.289467)">
+        <path d="M297.143,337.143C297.143,296.115 330.4,262.857 371.429,262.857L428.571,262.857C469.6,262.857 502.857,296.115 502.857,337.143C502.857,378.172 469.6,411.429 428.571,411.429L371.429,411.429C330.4,411.429 297.143,378.172 297.143,337.143" style="fill:white;fill-rule:nonzero;"/>
+    </g>
+    <g transform="matrix(0.121181,0,0,0.121181,1.527671,106.146772)">
+        <path d="M217.143,0L217.143,70.857C217.143,180.571 294.857,262.857 400,262.857C505.143,262.857 582.857,180.571 582.857,70.857L582.857,0L217.143,0Z" style="fill:rgb(242,153,0);fill-rule:nonzero;"/>
+    </g>
+    <defs>
+        <radialGradient id="_Radial1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0,-0.729901,-0.729901,-0,0.469855,0.371098)"><stop offset="0" style="stop-color:rgb(255,233,107);stop-opacity:1"/><stop offset="0.34" style="stop-color:rgb(255,217,56);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(251,189,5);stop-opacity:1"/></radialGradient>
+    </defs>
+</svg>
